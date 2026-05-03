@@ -1,0 +1,424 @@
+[
+  {
+    "timestamp": "2026-05-02T22:41:37",
+    "event": "server_start"
+  },
+  {
+    "timestamp": "2026-05-02T22:43:45",
+    "event": "server_start"
+  },
+  {
+    "timestamp": "2026-05-02T22:44:13",
+    "event": "client_join",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 48160
+    },
+    "name": "nycollas",
+    "message": "/JOIN"
+  },
+  {
+    "timestamp": "2026-05-02T22:44:22",
+    "event": "message",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 48160
+    },
+    "name": "nycollas",
+    "message": "essa eh uma mensagem"
+  },
+  {
+    "timestamp": "2026-05-02T22:46:41",
+    "event": "message",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 48160
+    },
+    "name": "nycollas",
+    "message": ""
+  },
+  {
+    "timestamp": "2026-05-02T22:46:45",
+    "event": "client_exit",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 48160
+    },
+    "name": "nycollas",
+    "message": "/EXIT"
+  },
+  {
+    "timestamp": "2026-05-02T22:58:50",
+    "event": "server_start"
+  },
+  {
+    "timestamp": "2026-05-02T22:59:10",
+    "event": "client_join",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 47174
+    },
+    "name": "josedasgoiaba",
+    "message": "/JOIN"
+  },
+  {
+    "timestamp": "2026-05-02T23:00:24",
+    "event": "message",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 47174
+    },
+    "name": "josedasgoiaba",
+    "message": "pode me ouvir?"
+  },
+  {
+    "timestamp": "2026-05-02T23:02:43",
+    "event": "server_shutdown"
+  },
+  {
+    "timestamp": "2026-05-02T23:05:09",
+    "event": "server_start"
+  },
+  {
+    "timestamp": "2026-05-02T23:11:42",
+    "event": "server_start"
+  },
+  {
+    "timestamp": "2026-05-02T23:12:02",
+    "event": "server_shutdown"
+  },
+  {
+    "timestamp": "2026-05-02T23:14:10",
+    "event": "server_start"
+  },
+  {
+    "timestamp": "2026-05-02T23:14:16",
+    "event": "client_join",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 60146
+    },
+    "name": "<function get_user_name at 0x7f9e847750d0>",
+    "message": "/JOIN"
+  },
+  {
+    "timestamp": "2026-05-02T23:15:38",
+    "event": "server_start"
+  },
+  {
+    "timestamp": "2026-05-02T23:15:44",
+    "event": "client_join",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 57132
+    },
+    "name": "anonymous5283",
+    "message": "/JOIN"
+  },
+  {
+    "timestamp": "2026-05-02T23:15:59",
+    "event": "message",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 57132
+    },
+    "name": "anonymous5283",
+    "message": "eu sou um usuário anonimo"
+  },
+  {
+    "timestamp": "2026-05-02T23:16:10",
+    "event": "message",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 57132
+    },
+    "name": "anonymous5283",
+    "message": "você não pode saber quem eu sou"
+  },
+  {
+    "timestamp": "2026-05-02T23:16:13",
+    "event": "message",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 57132
+    },
+    "name": "anonymous5283",
+    "message": "haha"
+  },
+  {
+    "timestamp": "2026-05-02T23:16:18",
+    "event": "server_shutdown"
+  },
+  {
+    "timestamp": "2026-05-02T23:17:08",
+    "event": "server_start"
+  },
+  {
+    "timestamp": "2026-05-02T23:17:22",
+    "event": "client_join",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 54600
+    },
+    "name": "jorginhodaspalestra",
+    "message": "/JOIN"
+  },
+  {
+    "timestamp": "2026-05-02T23:17:32",
+    "event": "message",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 54600
+    },
+    "name": "jorginhodaspalestra",
+    "message": "comando comando comando"
+  },
+  {
+    "timestamp": "2026-05-02T23:17:42",
+    "event": "server_shutdown"
+  },
+  {
+    "timestamp": "2026-05-02T23:34:22",
+    "event": "server_start"
+  },
+  {
+    "timestamp": "2026-05-02T23:34:55",
+    "event": "client_join",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 51294
+    },
+    "name": "doidinho",
+    "message": "/JOIN"
+  },
+  {
+    "timestamp": "2026-05-02T23:34:57",
+    "event": "message",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 51294
+    },
+    "name": "doidinho",
+    "message": "1"
+  },
+  {
+    "timestamp": "2026-05-02T23:35:54",
+    "event": "message",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 51294
+    },
+    "name": "doidinho",
+    "message": "oloquinho meu"
+  },
+  {
+    "timestamp": "2026-05-02T23:36:06",
+    "event": "client_exit",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 51294
+    },
+    "name": "doidinho",
+    "message": "/EXIT"
+  },
+  {
+    "timestamp": "2026-05-02T23:36:21",
+    "event": "client_join",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 50778
+    },
+    "name": "anonymous4443",
+    "message": "/JOIN"
+  },
+  {
+    "timestamp": "2026-05-02T23:36:48",
+    "event": "message",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 50778
+    },
+    "name": "anonymous4443",
+    "message": "so raqui hehe"
+  },
+  {
+    "timestamp": "2026-05-02T23:37:07",
+    "event": "server_shutdown"
+  },
+  {
+    "timestamp": "2026-05-02T23:45:31",
+    "event": "server_start"
+  },
+  {
+    "timestamp": "2026-05-02T23:47:59",
+    "event": "client_join",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 61695
+    },
+    "name": "/exit",
+    "message": "/JOIN"
+  },
+  {
+    "timestamp": "2026-05-02T23:48:04",
+    "event": "client_exit",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 61695
+    },
+    "name": "/exit",
+    "message": "/EXIT"
+  },
+  {
+    "timestamp": "2026-05-02T23:49:22",
+    "event": "client_join",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 54819
+    },
+    "name": "Jossuares",
+    "message": "/JOIN"
+  },
+  {
+    "timestamp": "2026-05-02T23:49:41",
+    "event": "message",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 54819
+    },
+    "name": "Jossuares",
+    "message": "ola"
+  },
+  {
+    "timestamp": "2026-05-02T23:50:25",
+    "event": "client_exit",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 54819
+    },
+    "name": "Jossuares",
+    "message": "/EXIT"
+  },
+  {
+    "timestamp": "2026-05-02T23:50:39",
+    "event": "client_join",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 65336
+    },
+    "name": "anonymous1786",
+    "message": "/JOIN"
+  },
+  {
+    "timestamp": "2026-05-02T23:50:52",
+    "event": "client_exit",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 65336
+    },
+    "name": "anonymous1786",
+    "message": "/EXIT"
+  },
+  {
+    "timestamp": "2026-05-02T23:50:59",
+    "event": "client_join",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 53305
+    },
+    "name": "Jossuares",
+    "message": "/JOIN"
+  },
+  {
+    "timestamp": "2026-05-02T23:51:04",
+    "event": "message",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 53305
+    },
+    "name": "Jossuares",
+    "message": "ola"
+  },
+  {
+    "timestamp": "2026-05-02T23:51:50",
+    "event": "client_exit",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 53305
+    },
+    "name": "Jossuares",
+    "message": "/EXIT"
+  },
+  {
+    "timestamp": "2026-05-02T23:52:50",
+    "event": "server_shutdown"
+  },
+  {
+    "timestamp": "2026-05-02T23:54:15",
+    "event": "server_start"
+  },
+  {
+    "timestamp": "2026-05-02T23:54:57",
+    "event": "client_join",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 49666
+    },
+    "name": "Sergio",
+    "message": "/JOIN"
+  },
+  {
+    "timestamp": "2026-05-02T23:55:00",
+    "event": "message",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 49666
+    },
+    "name": "Sergio",
+    "message": "ola"
+  },
+  {
+    "timestamp": "2026-05-02T23:55:10",
+    "event": "client_exit",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 49666
+    },
+    "name": "Sergio",
+    "message": "/EXIT"
+  },
+  {
+    "timestamp": "2026-05-02T23:55:22",
+    "event": "client_join",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 51475
+    },
+    "name": "anonymous3226",
+    "message": "/JOIN"
+  },
+  {
+    "timestamp": "2026-05-02T23:55:30",
+    "event": "message",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 51475
+    },
+    "name": "anonymous3226",
+    "message": "eu sou anonimo"
+  },
+  {
+    "timestamp": "2026-05-02T23:56:19",
+    "event": "client_exit",
+    "source": {
+      "host": "127.0.0.1",
+      "port": 51475
+    },
+    "name": "anonymous3226",
+    "message": "/EXIT"
+  },
+  {
+    "timestamp": "2026-05-02T23:56:21",
+    "event": "server_shutdown"
+  }
+]
